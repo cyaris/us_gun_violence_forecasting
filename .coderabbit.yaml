@@ -35,6 +35,9 @@ reviews:
       instructions: |
         Focus on changes introduced by the pull request.
 
+        A pull request from `dev` to `main` promotes every commit on `dev`, not only the work for its linked issues.
+        Judge its scope against the pull request description and the promoted commits.
+
         Prioritize:
         - Incorrect behavior and likely runtime bugs
         - Security vulnerabilities
